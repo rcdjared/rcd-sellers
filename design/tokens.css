@@ -1,0 +1,86 @@
+/* RCD Sellers Portal - approved v3 visual tokens */
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("./Figtree-1.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+2000-206F;
+}
+
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 300 900;
+  font-display: swap;
+  src: url("./Figtree-2.woff2") format("woff2");
+  unicode-range: U+0100-02FF, U+20A0-20C0;
+}
+
+:root {
+  --rcd-color-ink: #17211b;
+  --rcd-color-muted: #56615a;
+  --rcd-color-line: #dce1dd;
+  --rcd-color-wash: #f4f6f4;
+  --rcd-color-paper: #ffffff;
+  --rcd-color-green: #12663a;
+  --rcd-color-yellow: #ffc600;
+
+  --rcd-status-available-bg: #d5efdd;
+  --rcd-status-available-border: #2c7a48;
+  --rcd-status-available-fg: #17211b;
+  --rcd-status-on-hold-bg-start: #ffe0b0;
+  --rcd-status-on-hold-bg-end: #f6c675;
+  --rcd-status-on-hold-border: #94590a;
+  --rcd-status-on-hold-fg: #17211b;
+  --rcd-status-reserved-bg: #dbe6ff;
+  --rcd-status-reserved-dot: #9db8ee;
+  --rcd-status-reserved-border: #2b539f;
+  --rcd-status-reserved-fg: #17211b;
+  --rcd-status-sold-bg: #4d5650;
+  --rcd-status-sold-border: #343b36;
+  --rcd-status-sold-fg: #ffffff;
+  --rcd-status-unavailable-bg-start: #e8eae9;
+  --rcd-status-unavailable-bg-end: #c9ceca;
+  --rcd-status-unavailable-border: #6d766f;
+  --rcd-status-unavailable-fg: #17211b;
+
+  --rcd-font-family: "Figtree", Arial, sans-serif;
+  --rcd-font-size-display: 34px;
+  --rcd-font-size-h1: 28px;
+  --rcd-font-size-h2: 22px;
+  --rcd-font-size-h3: 19px;
+  --rcd-font-size-body: 15px;
+  --rcd-font-size-small: 13px;
+  --rcd-font-size-caption: 12px;
+  --rcd-line-height-tight: 1.05;
+  --rcd-line-height-heading: 1.2;
+  --rcd-line-height-body: 1.5;
+
+  --rcd-space-1: 4px;
+  --rcd-space-2: 8px;
+  --rcd-space-3: 12px;
+  --rcd-space-4: 16px;
+  --rcd-space-5: 20px;
+  --rcd-space-6: 24px;
+  --rcd-space-8: 32px;
+  --rcd-space-10: 40px;
+
+  --rcd-radius-small: 8px;
+  --rcd-radius-medium: 12px;
+  --rcd-radius-large: 24px;
+  --rcd-radius-card: 24px;
+  --rcd-radius-pill: 999px;
+
+  --rcd-shadow-none: none;
+  --rcd-shadow-float: 0 10px 24px rgb(23 33 27 / 12%);
+
+  --rcd-target-size: 44px;
+  --rcd-button-height: 48px;
+  --rcd-button-height-primary-mobile: 52px;
+  --rcd-nav-size: 52px;
+
+  --rcd-page-max-width: 1632px;
+  --rcd-mobile-width: 390px;
+}

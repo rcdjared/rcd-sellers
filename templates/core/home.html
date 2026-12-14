@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Foundation | RCD Sellers Portal{% endblock %}
+
+{% block content %}
+  <section aria-labelledby="foundation-title">
+    <h1 id="foundation-title">Foundation ready</h1>
+    <p>Signed in as {{ request.user.full_name|default:request.user.email }}.</p>
+    <p>Role: {{ request.user.get_role_display }}.</p>
+  </section>
+{% endblock %}
